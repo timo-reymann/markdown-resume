@@ -1,5 +1,9 @@
 <h1 align="center">Markdown Resume</h1>
 
+<p align="center">
+	<img width="300" src="./.github/images/logo.png">
+</p>
+
 <p align="center">Write an ATS-friendly resume in Markdown. Available for everyone, optimized for developers.</p>
 
 > **Note:** This is a fork of [junian/markdown-resume](https://github.com/junian/markdown-resume), which itself is a fork of [Oh My CV!](https://ohmycv.app/).
